@@ -11,11 +11,15 @@
         {
           "name": "Python",
           "url": "https://www.python.org"
+        },
+        {
+          "name": "Taichi",
+          "url": "https://www.taichi-lang.org/"
         }
       ],
       "link_git": "https://github.com/LucasVaugrente/fractals",
       "video": "/videos/fractals.mp4",
-      "image": "/img/projects/fractalls.png"
+      "image": "/img/projects/fractals.png"
     },
     {
       "date": 2024,
