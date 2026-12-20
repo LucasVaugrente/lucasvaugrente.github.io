@@ -2,6 +2,8 @@ const Section_projects = document.querySelector(".section-projects");
 const dynamicStylesProject = document.getElementById("project-styles");
 const mediaQueryProject = "@media screen and (max-width:950px) {";
 
+link_website = "https://lucasvaugrente.github.io/portfolio/"
+
 const removeChilds = (parent) => {
   while (parent.lastChild) {
     parent.removeChild(parent.lastChild);
@@ -119,7 +121,7 @@ const fetchProjects = (reveal, lang) => {
         agit.appendChild(seeCode);
 
         imgGit.classList.add("logo-github");
-        imgGit.setAttribute("src", "img/icones/logo/GitHub_blanc.webp");
+        imgGit.setAttribute("src", link_website + "img/icones/logo/GitHub_blanc.webp");
         if (lang === "fr") {
           imgGit.setAttribute("alt", "Logo Github");
           imgGit.setAttribute("title", "Lien Github");
@@ -170,7 +172,7 @@ const fetchProjects = (reveal, lang) => {
         let video = document.createElement("video");
         let source = document.createElement("source");
 
-        source.src = data.projects[index].video;
+        source.src = link_website + data.projects[index].video;
         source.type = "video/mp4";
         video.appendChild(source);
         video.setAttribute("autoplay", "");
