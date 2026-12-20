@@ -271,12 +271,19 @@
             <h1 class="eng_lang title-skills">Skills</h1>
 
             <div class="types_languages" role="tablist" aria-label="Catégories de compétences">
-                <button type="button" class="button-category-language-front">Frontend</button>
-                <button type="button" class="button-category-language-dev type_selected">
+                <button type="button" role="tab" aria-selected="false" class="button-category-language-front">
+                    Frontend
+                </button>
+                <button type="button" role="tab" aria-selected="true"
+                    class="button-category-language-dev type_selected">
                     Software Development
                 </button>
-                <button type="button" class="button-category-language-back">Backend</button>
-                <button type="button" class="button-category-language-data">Data</button>
+                <button type="button" role="tab" aria-selected="false" class="button-category-language-back">
+                    Backend
+                </button>
+                <button type="button" role="tab" aria-selected="false" class="button-category-language-data">
+                    Data
+                </button>
             </div>
 
             <h2 class="title_types">Software Development</h2>

@@ -138,14 +138,17 @@ nav a:active {
   background: none;
   border: none;
   cursor: pointer;
-  padding: 7px 5px 5px 5px;
   border-radius: 5px;
   transition: all 0.2s ease-in-out;
 }
 
+#selectLanguage img {
+  padding: 10px 12px;
+}
+
 .optionsLanguages {
   position: absolute;
-  top: 45px;
+  top: 51px;
   left: -5px;
   display: flex;
   flex-direction: column;
@@ -167,17 +170,17 @@ nav a:active {
 .optionsLanguages button {
   background: none;
   border: none;
-}
-
-.optionsLanguages button img {
-  cursor: pointer;
-  padding: 5px;
   border-radius: 5px;
+  cursor: pointer;
   transition: all 0.2s ease-in-out;
 }
 
+.optionsLanguages button img {
+  padding: 10px 12px;
+}
+
 #selectLanguage:hover,
-.optionsLanguages button img:hover {
+.optionsLanguages button:hover {
   background-color: rgba(131, 253, 245, 0.253);
 }
 
