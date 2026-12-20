@@ -21,9 +21,15 @@
     <meta property="og:image:height" content="1080">
     <meta property="og:title" content="Lucas Vaugrente">
 
+    <link rel="preload" href="fonts/Inter-Regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/Inter-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="data/projects.json" as="fetch" crossorigin>
+    <link rel="preload" href="data/experiences.json" as="fetch" crossorigin>
+    <link rel="preload" href="data/skills.json" as="fetch" crossorigin>
+
     <link rel="icon" type="image/webp" sizes="16x16" href="img/profile/logo_ico.webp" style="border-radius: 50px;">
 
-    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/nav.css">
     <link rel="stylesheet" href="css/welcome.css">
     <link rel="stylesheet" href="css/myself.css">
@@ -31,7 +37,6 @@
     <link rel="stylesheet" href="css/skills.css">
     <link rel="stylesheet" href="css/experiences.css">
     <link rel="stylesheet" href="css/contact.css">
-    <link rel="stylesheet" href="css/footer.css">
 
     <style id="project-styles"></style>
     <style id="experience-styles"></style>
@@ -46,9 +51,9 @@
         <nav>
             <div class="logo_and_languages">
                 <a class="logo fr_lang" href="#welcome"><img src="img/profile/logo_ico.webp" alt="Menu Accueil"
-                        title="Accueil" width="50" height="50"></a>
+                        fetchpriority=high title="Accueil" width="50" height="50"></a>
                 <a class="logo eng_lang" href="#welcome"><img src="img/profile/logo_ico.webp" alt="Menu Home"
-                        title="Home" width="50" height="50"></a>
+                        fetchpriority=high title="Home" width="50" height="50"></a>
                 <div class="selectLanguageContainer">
                     <button class="nav_reveal0" id="selectLanguage"><img class="languageSelected"
                             alt="Langue Selectionné Logo" src="img/icones/logo/fr_icon.webp" width="25"
@@ -314,15 +319,14 @@
 
     </main>
 
-    <script src="js/reveal_info.js"></script>
-    <script src="js/skills.js"></script>
-    <script src="js/navbar.js"></script>
-    <script src="js/projects.js"></script>
-    <script src="js/experiences.js"></script>
-    <script src="js/download.js"></script>
-
-    <script src="librairies/particles.js"></script>
-    <script src="js/app.js"></script>
+    <script defer src="js/reveal_info.js"></script>
+    <script defer src="js/skills.js"></script>
+    <script defer src="js/navbar.js"></script>
+    <script defer src="js/projects.js"></script>
+    <script defer src="js/experiences.js"></script>
+    <script defer src="js/download.js"></script>
+    <script defer src="librairies/particles.js"></script>
+    <script defer src="js/app.js"></script>
 
 </body>
 
