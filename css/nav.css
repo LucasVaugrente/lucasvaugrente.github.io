@@ -164,7 +164,12 @@ nav a:active {
   opacity: 1;
 }
 
-.optionsLanguages img {
+.optionsLanguages button {
+  background: none;
+  border: none;
+}
+
+.optionsLanguages button img {
   cursor: pointer;
   padding: 5px;
   border-radius: 5px;
@@ -172,12 +177,12 @@ nav a:active {
 }
 
 #selectLanguage:hover,
-.optionsLanguages img:hover {
+.optionsLanguages button img:hover {
   background-color: rgba(131, 253, 245, 0.253);
 }
 
 #selectLanguage:active,
-.optionsLanguages img:active {
+.optionsLanguages button img:active {
   transition: none;
   background-color: rgba(131, 253, 245, 0.445);
 }

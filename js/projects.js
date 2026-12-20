@@ -159,6 +159,13 @@ const fetchProjects = (reveal, lang) => {
         let lien_vid = document.createElement("a");
         lien_vid.setAttribute("href", data.projects[index].link_git);
         lien_vid.setAttribute("target", "_blank");
+        if (lang === "fr") {
+          lien_vid.setAttribute('aria-label', `Voir le projet ${data.projects[index].title} sur GitHub`);
+        }
+        if (lang === "en") {
+          lien_vid.setAttribute('aria-label', `See the project ${data.projects[index].title} on GitHub`);
+        }
+        lien_vid.rel = 'noopener';
 
         lien_vid.classList.add(data.projects[index].class);
 

@@ -21,8 +21,9 @@
     <meta property="og:image:height" content="1080">
     <meta property="og:title" content="Lucas Vaugrente">
 
-    <link rel="preload" href="fonts/Inter-Regular.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="fonts/Inter-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/Inter-Regular-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/Inter-SemiBold-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/Inter-Medium-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="data/projects.json" as="fetch" crossorigin>
     <link rel="preload" href="data/experiences.json" as="fetch" crossorigin>
     <link rel="preload" href="data/skills.json" as="fetch" crossorigin>
@@ -55,14 +56,16 @@
                 <a class="logo eng_lang" href="#welcome"><img src="img/profile/logo_ico.webp" alt="Menu Home"
                         fetchpriority=high title="Home" width="50" height="50"></a>
                 <div class="selectLanguageContainer">
-                    <button class="nav_reveal0" id="selectLanguage"><img class="languageSelected"
-                            alt="Langue Selectionné Logo" src="img/icones/logo/fr_icon.webp" width="25"
-                            height="25"></button>
+                    <button class="nav_reveal0" id="selectLanguage" aria-label="Changer de langue" aria-haspopup="true">
+                        <img class="languageSelected" alt="" src="img/icones/logo/fr_icon.webp" width="25" height="25">
+                    </button>
                     <div class="optionsLanguages">
-                        <img id="FR_option" class="optionLanguage" alt="Language FR" title="Français"
-                            src="img/icones/logo/fr_icon.webp" width="25" height="25">
-                        <img id="EN_option" class="optionLanguage" alt="Language EN" title="English"
-                            src="img/icones/logo/en_icon.webp" width="25" height="25">
+                        <button id="FR_option" class="optionLanguage" aria-label="Français">
+                            <img src="img/icones/logo/fr_icon.webp" alt="" width="25" height="25">
+                        </button>
+                        <button id="EN_option" class="optionLanguage" aria-label="English">
+                            <img src="img/icones/logo/en_icon.webp" alt="" width="25" height="25">
+                        </button>
                     </div>
                 </div>
             </div>

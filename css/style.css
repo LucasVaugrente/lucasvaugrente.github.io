@@ -18,19 +18,19 @@
 
 @font-face {
   font-family: "inter_regular";
-  src: url("../fonts/Inter-Regular.woff2") format("woff2");
+  src: url("../fonts/Inter-Regular-latin.woff2") format("woff2");
   font-display: swap;
 }
 
 @font-face {
   font-family: "inter_semibold";
-  src: url("../fonts/Inter-SemiBold.woff2") format("woff2");
+  src: url("../fonts/Inter-SemiBold-latin.woff2") format("woff2");
   font-display: swap;
 }
 
 @font-face {
   font-family: "inter_medium";
-  src: url("../fonts/Inter-Medium.woff2") format("woff2");
+  src: url("../fonts/Inter-Medium-latin.woff2") format("woff2");
   font-display: swap;
 }
 
