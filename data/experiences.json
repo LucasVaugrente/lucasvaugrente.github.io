@@ -37,7 +37,7 @@
           "url": "https://cloud.google.com/"
         }
       ],
-      "image": "/img/experiences/worldline.jpeg"
+      "image": "/img/experiences/worldline.webp"
     },
     {
       "date": "2025",
@@ -68,7 +68,7 @@
           "url": "https://www.docker.com"
         }
       ],
-      "image": "/img/experiences/imt-tasc.webm"
+      "image": "/img/experiences/imt-tasc.webp"
     },
     {
       "date": "2023-2024",
@@ -99,7 +99,7 @@
           "url": "https://leafletjs.com/"
         }
       ],
-      "image": "/img/experiences/mobil-inn.png"
+      "image": "/img/experiences/mobil-inn.webp"
     },
     {
       "date": "2023",
@@ -126,7 +126,7 @@
           "url": "https://vuejs.org"
         }
       ],
-      "image": "/img/experiences/tac_economics.png"
+      "image": "/img/experiences/tac_economics.webp"
     }
   ]
 }
