@@ -8,8 +8,6 @@ const removeChilds = (parent) => {
   }
 };
 
-link_website = "https://lucasvaugrente.github.io/portfolio/";
-
 FR_option.addEventListener("click", () => {
   fetchProjects(false, "fr");
 });
@@ -27,7 +25,7 @@ if (/Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(naviga
 
 
 const fetchProjects = (reveal, lang) => {
-  fetch(link_website + "data/projects.json")
+  fetch("data/projects.json")
     .then((response) => response.json())
     .then((data) => {
       removeChilds(Section_projects);
@@ -146,7 +144,7 @@ const fetchProjects = (reveal, lang) => {
 
           cssRules += `
                     .project_${numproject}:before {
-                        background-image: url("${link_website + backgroundImage
+                        background-image: url("${backgroundImage
             }");
                     }
                 `;
@@ -172,7 +170,7 @@ const fetchProjects = (reveal, lang) => {
         let video = document.createElement("video");
         let source = document.createElement("source");
 
-        source.src = link_website + data.projects[index].video;
+        source.src = data.projects[index].video;
         source.type = "video/mp4";
         video.appendChild(source);
         video.setAttribute("autoplay", "");

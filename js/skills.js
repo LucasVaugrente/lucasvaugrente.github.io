@@ -8,9 +8,7 @@ const blockSoftwareDev = document.querySelector(".software");
 const blockBackEnd = document.querySelector(".back");
 const blockData = document.querySelector(".data");
 
-link_website = "https://lucasvaugrente.github.io/portfolio/";
-
-fetch(link_website + "data/skills.json")
+fetch("data/skills.json")
   .then((response) => response.json())
   .then((data) => {
     for (const type in data.skills) {
@@ -26,9 +24,10 @@ fetch(link_website + "data/skills.json")
         div_image.classList.add("image");
 
         link.setAttribute("target", "_blank");
+        link.setAttribute("rel", "noopener");
         link.setAttribute("href", data.skills[type][index].link);
 
-        img.setAttribute("src", link_website + data.skills[type][index].image);
+        img.setAttribute("src", data.skills[type][index].image);
         img.setAttribute("alt", "Logo " + data.skills[type][index].name);
         img.setAttribute("title", data.skills[type][index].name);
         img.setAttribute("width", "75");

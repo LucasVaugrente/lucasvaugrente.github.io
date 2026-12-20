@@ -2,8 +2,6 @@ const Section_experiences = document.querySelector(".section-experiences");
 const dynamicStylesExperience = document.getElementById("experience-styles");
 const mediaQueryExperience = "@media screen and (max-width:950px) {";
 
-link_website = "https://lucasvaugrente.github.io/portfolio/";
-
 FR_option.addEventListener("click", () => {
   fetchExperiences(false, "fr");
 });
@@ -13,7 +11,7 @@ EN_option.addEventListener("click", () => {
 });
 
 const fetchExperiences = (reveal, lang) => {
-  fetch(link_website + "data/experiences.json")
+  fetch("data/experiences.json")
     .then((response) => response.json())
     .then((data) => {
       removeChilds(Section_experiences);
@@ -90,7 +88,7 @@ const fetchExperiences = (reveal, lang) => {
 
         /* ########################## Image experience ########################## */
         let img = document.createElement("img");
-        img.setAttribute("src", link_website + data.experiences[index].image);
+        img.setAttribute("src", data.experiences[index].image);
         img.setAttribute("alt", "Image Experience");
 
         /* ########################## Background Image Projects Responsive ########################## */
@@ -101,9 +99,7 @@ const fetchExperiences = (reveal, lang) => {
 
           cssRules += `
                     .experience_${numproject}:before {
-                        background-image: url("${
-                          link_website + backgroundImage
-                        }");
+                        background-image: url("${backgroundImage}");
                     }
                 `;
         }
