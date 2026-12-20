@@ -15,8 +15,9 @@ const fetchExperiences = (reveal, lang) => {
     .then((response) => response.json())
     .then((data) => {
       removeChilds(Section_experiences);
+      const backgroundRules = [];
 
-      for (let index = 0; index < data.experiences.length; index++) {
+      data.experiences.forEach((experience, index) => {
         let article = document.createElement("article");
         let bloc_content = document.createElement("div");
         let bloc_title = document.createElement("div");
@@ -91,21 +92,9 @@ const fetchExperiences = (reveal, lang) => {
         img.setAttribute("src", link_website + data.experiences[index].image);
         img.setAttribute("alt", "Image Experience");
 
-        /* ########################## Background Image Projects Responsive ########################## */
-        let cssRules = mediaQueryExperience;
-        for (let index = 0; index < data.experiences.length; index++) {
-          const numproject = index + 1;
-          const backgroundImage = data.experiences[index].image;
-
-          cssRules += `
-                    .experience_${numproject}:before {
-                        background-image: url("${backgroundImage}");
-                    }
-                `;
-        }
-        cssRules += "}";
-
-        dynamicStylesExperience.innerHTML = cssRules;
+        backgroundRules.push(
+          `.experience_${index + 1}:before { background-image: url("${experience.image}"); }`
+        );
 
         bloc_content.appendChild(bloc_title);
         bloc_content.appendChild(Text_Desc);
@@ -126,7 +115,9 @@ const fetchExperiences = (reveal, lang) => {
         }
 
         Section_experiences.appendChild(article);
-      }
+      });
+
+      dynamicStylesExperience.textContent = `${mediaQueryExperience} ${backgroundRules.join("\n")} }`;
     })
     .catch((error) => console.error(error));
 };

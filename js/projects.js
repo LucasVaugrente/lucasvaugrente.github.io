@@ -28,8 +28,9 @@ const fetchProjects = (reveal, lang) => {
     .then((response) => response.json())
     .then((data) => {
       removeChilds(Section_projects);
+      const backgroundRules = [];
 
-      for (let index = 0; index < data.projects.length; index++) {
+      data.projects.forEach((project, index) => {
         let article = document.createElement("article");
         let bloc_content = document.createElement("div");
         let bloc_title = document.createElement("div");
@@ -137,20 +138,9 @@ const fetchProjects = (reveal, lang) => {
         bloc_lan_git.appendChild(agit);
 
         /* ########################## Background Image Projects Responsive ########################## */
-        let cssRules = mediaQueryProject;
-        for (let index = 0; index < data.projects.length; index++) {
-          const numproject = index + 1;
-          const backgroundImage = data.projects[index].image;
-
-          cssRules += `
-                    .project_${numproject}:before {
-                        background-image: url("${backgroundImage}");
-                    }
-                `;
-        }
-        cssRules += "}";
-
-        dynamicStylesProject.innerHTML = cssRules;
+        backgroundRules.push(
+          `.project_${index + 1}:before { background-image: url("${project.image}"); }`
+        );
 
         /* ########################## Video project ########################## */
         let lien_vid = document.createElement("a");
@@ -204,7 +194,9 @@ const fetchProjects = (reveal, lang) => {
         }
 
         Section_projects.appendChild(article);
-      }
+      });
+
+      dynamicStylesProject.textContent = `${mediaQueryProject} ${backgroundRules.join("\n")} }`;
     })
     .catch((error) => console.error(error));
 };
