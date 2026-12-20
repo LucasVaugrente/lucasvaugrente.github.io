@@ -139,7 +139,7 @@ const fetchProjects = (reveal, lang) => {
 
         /* ########################## Background Image Projects Responsive ########################## */
         backgroundRules.push(
-          `.project_${index + 1}:before { background-image: url("${project.image}"); }`
+          `.project_${index + 1}:before { background-image: url("${link_website + project.image}"); }`
         );
 
         /* ########################## Video project ########################## */

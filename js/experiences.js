@@ -92,8 +92,9 @@ const fetchExperiences = (reveal, lang) => {
         img.setAttribute("src", link_website + data.experiences[index].image);
         img.setAttribute("alt", "Image Experience");
 
+        /* ########################## Background Image Projects Responsive ########################## */
         backgroundRules.push(
-          `.experience_${index + 1}:before { background-image: url("${experience.image}"); }`
+          `.experience_${index + 1}:before { background-image: url("${link_website + experience.image}"); }`
         );
 
         bloc_content.appendChild(bloc_title);
