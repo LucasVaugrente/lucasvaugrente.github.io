@@ -2,8 +2,6 @@ const Section_experiences = document.querySelector(".section-experiences");
 const dynamicStylesExperience = document.getElementById("experience-styles");
 const mediaQueryExperience = "@media screen and (max-width:950px) {";
 
-link_website = "https://lucasvaugrente.github.io/portfolio/"
-
 FR_option.addEventListener("click", () => {
   fetchExperiences(false, "fr");
 });

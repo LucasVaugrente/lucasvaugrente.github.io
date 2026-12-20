@@ -1,71 +1,69 @@
-<!DOCTYPE html>
+<!doctype html>
 
 <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="fr" lang="fr">
 
 <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="description" content="Site Portfolio" />
+    <meta name="keywords" content="HTML, CSS, JavaScript, Portfolio" />
+    <meta name="author" content="Lucas Vaugrente" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="description" content="Site Portfolio">
-    <meta name="keywords" content="HTML, CSS, JavaScript, Portfolio">
-    <meta name="author" content="Lucas Vaugrente">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.lucasvaugrente.fr" />
+    <meta property="og:image" content="https://www.lucasvaugrente.fr/img/projects/fond_portfolio.png" />
+    <meta property="og:image:url" content="https://www.lucasvaugrente.fr/img/projects/fond_portfolio.png" />
+    <meta property="og:image:secure_url" content="https://www.lucasvaugrente.fr/img/projects/fond_portfolio.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1920" />
+    <meta property="og:image:height" content="1080" />
+    <meta property="og:title" content="Lucas Vaugrente" />
 
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://www.lucasvaugrente.fr">
-    <meta property="og:image" content="https://www.lucasvaugrente.fr/img/projects/fond_portfolio.png">
-    <meta property="og:image:url" content="https://www.lucasvaugrente.fr/img/projects/fond_portfolio.png">
-    <meta property="og:image:secure_url" content="https://www.lucasvaugrente.fr/img/projects/fond_portfolio.png">
-    <meta property="og:image:type" content="image/png">
-    <meta property="og:image:width" content="1920">
-    <meta property="og:image:height" content="1080">
-    <meta property="og:title" content="Lucas Vaugrente">
+    <link rel="preload" href="fonts/Inter-Regular-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/Inter-SemiBold-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/Inter-Medium-latin.woff2" as="font" type="font/woff2" crossorigin />
 
-    <link rel="preload" href="fonts/Inter-Regular-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="fonts/Inter-SemiBold-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="fonts/Inter-Medium-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="data/projects.json" as="fetch" crossorigin />
+    <link rel="preload" href="data/experiences.json" as="fetch" crossorigin />
+    <link rel="preload" href="data/skills.json" as="fetch" crossorigin />
 
-    <link rel="preload" href="data/projects.json" as="fetch" crossorigin>
-    <link rel="preload" href="data/experiences.json" as="fetch" crossorigin>
-    <link rel="preload" href="data/skills.json" as="fetch" crossorigin>
+    <link rel="icon" type="image/webp" sizes="16x16" href="img/profile/logo_ico.webp" style="border-radius: 50px" />
 
-    <link rel="icon" type="image/webp" sizes="16x16" href="img/profile/logo_ico.webp" style="border-radius: 50px;">
-
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/nav.css">
-    <link rel="stylesheet" href="css/welcome.css">
-    <link rel="stylesheet" href="css/myself.css">
-    <link rel="stylesheet" href="css/projects.css">
-    <link rel="stylesheet" href="css/skills.css">
-    <link rel="stylesheet" href="css/experiences.css">
-    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/nav.css" />
+    <link rel="stylesheet" href="css/welcome.css" />
+    <link rel="stylesheet" href="css/myself.css" />
+    <link rel="stylesheet" href="css/projects.css" />
+    <link rel="stylesheet" href="css/skills.css" />
+    <link rel="stylesheet" href="css/experiences.css" />
+    <link rel="stylesheet" href="css/contact.css" />
 
     <style id="project-styles"></style>
     <style id="experience-styles"></style>
 
     <title>Lucas Vaugrente</title>
-
 </head>
 
 <body>
-
     <main>
         <nav>
             <div class="logo_and_languages">
                 <a class="logo fr_lang" href="#welcome"><img src="img/profile/logo_ico.webp" alt="Menu Accueil"
-                        fetchpriority=high title="Accueil" width="50" height="50"></a>
+                        fetchpriority="high" title="Accueil" width="50" height="50" /></a>
                 <a class="logo eng_lang" href="#welcome"><img src="img/profile/logo_ico.webp" alt="Menu Home"
-                        fetchpriority=high title="Home" width="50" height="50"></a>
+                        fetchpriority="high" title="Home" width="50" height="50" /></a>
                 <div class="selectLanguageContainer">
                     <button class="nav_reveal0" id="selectLanguage" aria-label="Changer de langue" aria-haspopup="true">
-                        <img class="languageSelected" alt="" src="img/icones/logo/fr_icon.webp" width="25" height="25">
+                        <img class="languageSelected" alt="" src="img/icones/logo/fr_icon.webp" width="25"
+                            height="25" />
                     </button>
                     <div class="optionsLanguages">
                         <button id="FR_option" class="optionLanguage" aria-label="Français">
-                            <img src="img/icones/logo/fr_icon.webp" alt="" width="25" height="25">
+                            <img src="img/icones/logo/fr_icon.webp" alt="" width="25" height="25" />
                         </button>
                         <button id="EN_option" class="optionLanguage" aria-label="English">
-                            <img src="img/icones/logo/en_icon.webp" alt="" width="25" height="25">
+                            <img src="img/icones/logo/en_icon.webp" alt="" width="25" height="25" />
                         </button>
                     </div>
                 </div>
@@ -87,33 +85,36 @@
                 <a class="eng_lang nav_reveal6 link-contact" href="#contact">Contact</a>
 
                 <img src="img/menu_burger/close_icon.svg" alt="Menu Burger" title="Close the menu"
-                    class="menu-burger-close">
+                    class="menu-burger-close" />
             </div>
 
-            <img src="img/menu_burger/burger-icon.svg" alt="Menu Burger" title="Menu" class="menu-burger">
+            <img src="img/menu_burger/burger-icon.svg" alt="Menu Burger" title="Menu" class="menu-burger" />
         </nav>
 
         <div id="welcome">
-            <canvas class="welcome-canvas-el" width="1864" height="931" style="width: 100%; height: 100%;"></canvas>
+            <canvas class="welcome-canvas-el" width="1864" height="931" style="width: 100%; height: 100%"></canvas>
             <div class="content">
                 <span class="fr_lang welcome reveal-1">Bienvenue sur mon site, je suis</span>
                 <span class="fr_lang name reveal-2">Lucas Vaugrente</span>
                 <span class="fr_lang status reveal-3">Étudiant en Informatique</span>
-                <span class="fr_lang pitch reveal-4">J'étudie en ce moment à <a class="school-site"
-                        href="https://polytech.univ-tours.fr/" target="_blank">Polytech Tours</a>. Je suis
-                    actuellement en 5ème année du cycle ingénieur en informatique.</span>
-                <button class="fr_lang btn-welcome reveal-5"
-                    onclick="window.location.href='#myself';">Commencer</button>
+                <span class="fr_lang pitch reveal-4">J'étudie en ce moment à
+                    <a class="school-site" href="https://polytech.univ-tours.fr/" target="_blank">Polytech Tours</a>. Je
+                    suis actuellement en 5ème année du cycle ingénieur en
+                    informatique.</span>
+                <button class="fr_lang btn-welcome reveal-5" onclick="window.location.href = '#myself'">
+                    Commencer
+                </button>
 
                 <span class="eng_lang welcome reveal-1">Welcome, my name is</span>
                 <span class="eng_lang name reveal-2">Lucas Vaugrente</span>
                 <span class="eng_lang status reveal-3">Computer science student</span>
-                <span class="eng_lang pitch reveal-4">I am currently studying at <a class="school-site"
-                        href="https://polytech.univ-tours.fr/" target="_blank">Polytech Tours</a>. I am currently in my
-                    fifth year of a computer science degree.
+                <span class="eng_lang pitch reveal-4">I am currently studying at
+                    <a class="school-site" href="https://polytech.univ-tours.fr/" target="_blank">Polytech Tours</a>. I
+                    am currently in my fifth year of a computer science degree.
                 </span>
-                <button class="eng_lang btn-welcome reveal-5" onclick="window.location.href='#myself';">Get
-                    started</button>
+                <button class="eng_lang btn-welcome reveal-5" onclick="window.location.href = '#myself'">
+                    Get started
+                </button>
             </div>
         </div>
 
@@ -122,95 +123,130 @@
             <h1 class="eng_lang title_myself">About me</h1>
             <div class="studies-block">
                 <div class="profile reveal-">
-                    <img src="img/profile/profile-picture.webp" alt="Mon portait" title="Portait" width='350'
-                        height='350'>
+                    <img src="img/profile/profile-picture.webp" alt="Mon portait" title="Portait" width="350"
+                        height="350" />
                 </div>
                 <div class="studies">
-                    <p class="fr_lang situationNow">Actuellement à <span class="lien_myself"><a
-                                href="https://polytech.univ-tours.fr/" target="_blank">Polytech Tours</a></span>, je
-                        suis en 5ème année de cycle ingénieur. Je souhaite faire un stage
-                        à l'étranger pour me familiariser plus avec le métier d'ingénieur.
+                    <p class="fr_lang situationNow">
+                        Actuellement à
+                        <span class="lien_myself"><a href="https://polytech.univ-tours.fr/" target="_blank">Polytech
+                                Tours</a></span>, je suis en 5ème année de cycle ingénieur. Je souhaite faire un
+                        stage à l'étranger pour me familiariser plus avec le métier
+                        d'ingénieur.
                     </p>
-                    <p class="eng_lang situationNow">Currently in a Master's program in Computer Science at <span
-                            class="lien_myself"><a href="https://polytech.univ-tours.fr/" target="_blank">Polytech
-                                Tours</a></span>, I am in my 5th year of computer science studies. I plan to do an
-                        internship abroad to gain more experience in the engineering field.
+                    <p class="eng_lang situationNow">
+                        Currently in a Master's program in Computer Science at
+                        <span class="lien_myself"><a href="https://polytech.univ-tours.fr/" target="_blank">Polytech
+                                Tours</a></span>, I am in my 5th year of computer science studies. I plan to do
+                        an internship abroad to gain more experience in the engineering
+                        field.
                     </p>
-                    <p class="fr_lang situationNow">Je fais de plus en plus de <span class="lien_myself"><a
-                                href="#projects">projets</a></span>
-                        personnels en dehors de l'activité scolaire afin de
-                        m'améliorer sur des langages appris durant ma formation. Je suis assez passionné et curieux pour
-                        découvrir de nouveaux languages de programmation, cela me permet de diversifier ma culture dans
+                    <p class="fr_lang situationNow">
+                        Je fais de plus en plus de
+                        <span class="lien_myself"><a href="#projects">projets</a></span>
+                        personnels en dehors de l'activité scolaire afin de m'améliorer
+                        sur des langages appris durant ma formation. Je suis assez
+                        passionné et curieux pour découvrir de nouveaux languages de
+                        programmation, cela me permet de diversifier ma culture dans
                         l'informatique.
                     </p>
-                    <p class="eng_lang situationNow">I am increasingly working on <span class="lien_myself"><a
-                                href="#projects">personal projects</a></span> outside of school activities to improve my
-                        skills in languages learned during my studies. I am quite passionate and curious about
-                        discovering new programming languages, which allows me to diversify my knowledge in
-                        computer science.
+                    <p class="eng_lang situationNow">
+                        I am increasingly working on
+                        <span class="lien_myself"><a href="#projects">personal projects</a></span>
+                        outside of school activities to improve my skills in languages
+                        learned during my studies. I am quite passionate and curious about
+                        discovering new programming languages, which allows me to
+                        diversify my knowledge in computer science.
                     </p>
                     <div class="studies_career">
                         <ul>
                             <li>
                                 <div class="date">2018 - 2021</div>
-                                <div class="fr_lang title"><b>Baccalauréat Général</b> option Mathématiques, Numérique
-                                    Scientifique et Informatique et Maths Expertes</div>
-                                <div class="eng_lang title"><b>High School</b> Mathematics, Computer Science, and
-                                    Advanced Mathematics options</div>
+                                <div class="fr_lang title">
+                                    <b>Baccalauréat Général</b> option Mathématiques, Numérique
+                                    Scientifique et Informatique et Maths Expertes
+                                </div>
+                                <div class="eng_lang title">
+                                    <b>High School</b> Mathematics, Computer Science, and
+                                    Advanced Mathematics options
+                                </div>
                                 <div class="descr">
-                                    <p><span class="lien_myself"><a href="https://www.lesrimains.org"
-                                                target="_blank">Lycée Les Rimains Saint-Malo</a></span></p>
+                                    <p>
+                                        <span class="lien_myself"><a href="https://www.lesrimains.org"
+                                                target="_blank">Lycée Les Rimains Saint-Malo</a></span>
+                                    </p>
                                 </div>
                                 <a class="logoSchool" href="https://www.lesrimains.org" target="_blank">
-                                    <img src="img/icones/logo/les_rimains.webp" alt="Les Rimains Logo"
-                                        title="Lycée Les Rimains"></a>
+                                    <img src="img/icones/logo/les_rimains-logo.webp" alt="Les Rimains Logo"
+                                        title="Lycée Les Rimains" /></a>
                             </li>
                             <li>
                                 <div class="date">2021 - 2024</div>
-                                <div class="fr_lang title"><b>Bachelor Universitaire de Technologie</b> Informatique
+                                <div class="fr_lang title">
+                                    <b>Bachelor Universitaire de Technologie</b> Informatique
                                 </div>
-                                <div class="eng_lang title"><b>Bachelor of Technology</b> in Computer Science</div>
+                                <div class="eng_lang title">
+                                    <b>Bachelor of Technology</b> in Computer Science
+                                </div>
                                 <div class="fr_lang descr">
-                                    <p><span class="lien_myself"><a href="https://iut-lannion.univ-rennes1.fr/"
-                                                target="_blank">IUT de Lannion</a></span></p>
+                                    <p>
+                                        <span class="lien_myself"><a href="https://iut-lannion.univ-rennes1.fr/"
+                                                target="_blank">IUT de Lannion</a></span>
+                                    </p>
                                 </div>
                                 <div class="eng_lang descr">
-                                    <p><span class="lien_myself"><a href="https://iut-lannion.univ-rennes1.fr/"
-                                                target="_blank">IUT of Lannion</a></span></p>
+                                    <p>
+                                        <span class="lien_myself"><a href="https://iut-lannion.univ-rennes1.fr/"
+                                                target="_blank">IUT of Lannion</a></span>
+                                    </p>
                                 </div>
                                 <a class="logoSchool" href="https://iut-lannion.univ-rennes1.fr/" target="_blank">
-                                    <img src="img/icones/logo/iutLannion.webp" alt="Iut de Lannion Logo"
-                                        title="IUT de Lannion">
+                                    <img src="img/icones/logo/iut_de_lannion-logo.webp" alt="Iut de Lannion Logo"
+                                        title="IUT de Lannion" />
                                 </a>
                             </li>
                             <li>
                                 <div class="date">2024 - 2025</div>
-                                <div class="fr_lang title"><b>Master Informatique</b> Smart Computing</div>
-                                <div class="eng_lang title"><b>Master in Computer Science</b> Smart Computing</div>
+                                <div class="fr_lang title">
+                                    <b>Master Informatique</b> Smart Computing
+                                </div>
+                                <div class="eng_lang title">
+                                    <b>Master in Computer Science</b> Smart Computing
+                                </div>
                                 <div class="fr_lang descr">
-                                    <p><span class="lien_myself"><a href="https://www.univ-nantes.fr/"
-                                                target="_blank">Université de Nantes</a></span></p>
+                                    <p>
+                                        <span class="lien_myself"><a href="https://www.univ-nantes.fr/"
+                                                target="_blank">Université de Nantes</a></span>
+                                    </p>
                                 </div>
                                 <div class="eng_lang descr">
-                                    <p><span class="lien_myself"><a href="https://www.univ-nantes.fr/"
-                                                target="_blank">Nantes University</a></span></p>
+                                    <p>
+                                        <span class="lien_myself"><a href="https://www.univ-nantes.fr/"
+                                                target="_blank">Nantes University</a></span>
+                                    </p>
                                 </div>
                                 <a class="logoSchool" href="https://www.univ-nantes.fr/" target="_blank">
-                                    <img src="img/icones/logo/universiteNantes.webp" alt="Université de Nantes Logo"
-                                        title="Université de Nantes">
+                                    <img src="img/icones/logo/universite_nantes-logo.webp"
+                                        alt="Université de Nantes Logo" title="Université de Nantes" />
                                 </a>
                             </li>
                             <li>
                                 <div class="date">2025 - 2027</div>
-                                <div class="fr_lang title"><b>Ecole d'ingénieur</b> Informatique</div>
-                                <div class="eng_lang title"><b>Master Degree</b> Computer Science</div>
+                                <div class="fr_lang title">
+                                    <b>Ecole d'ingénieur</b> Informatique
+                                </div>
+                                <div class="eng_lang title">
+                                    <b>Master Degree</b> Computer Science
+                                </div>
                                 <div class="descr">
-                                    <p><span class="lien_myself"><a href="https://polytech.univ-tours.fr/"
-                                                target="_blank">Polytech Tours</a></span></p>
+                                    <p>
+                                        <span class="lien_myself"><a href="https://polytech.univ-tours.fr/"
+                                                target="_blank">Polytech Tours</a></span>
+                                    </p>
                                 </div>
                                 <a class="logoSchool" href="https://polytech.univ-tours.fr/" target="_blank">
-                                    <img src="img/icones/logo/polytechTours.webp" alt="Polytech Tours Logo"
-                                        title="Polytech Tours">
+                                    <img src="img/icones/logo/polytech_tours-logo.webp" alt="Polytech Tours Logo"
+                                        title="Polytech Tours" />
                                 </a>
                             </li>
                         </ul>
@@ -234,7 +270,9 @@
             <h1 class="eng_lang title-skills">Skills</h1>
             <div class="types_languages">
                 <h3 class="button-category-language-front">Frontend</h3>
-                <h3 class="button-category-language-dev type_selected">Software Development</h3>
+                <h3 class="button-category-language-dev type_selected">
+                    Software Development
+                </h3>
                 <h3 class="button-category-language-back">Backend</h3>
                 <h3 class="button-category-language-data">Data</h3>
             </div>
@@ -272,31 +310,29 @@
             <div class="section-contact">
                 <div class="contact-block">
                     <a class="revealBlock" href="mailto:lucasvaugrente35@gmail.com" target="_blank"
-                        style="--size: 505px;">
-                        <img src="img/icones/logo/Mail.png" width="75" height="75" alt="Logo Mail">
+                        style="--size: 505px">
+                        <img src="img/icones/logo/Mail.png" width="75" height="75" alt="Logo Mail" />
                         <span class="info-mail lien_contacts">lucasvaugrente35@gmail.com</span>
                     </a>
                     <a class="cv-block revealBlock" href="download/cv_lucas_vaugrente_fr.pdf" target="_blank"
-                        rel="noopener" style="--size: 230px;">
+                        rel="noopener" style="--size: 230px">
                         <img src="img/icones/logo/download.webp" width="75" height="75" alt=""
-                            style="border-radius: 50px;">
+                            style="border-radius: 50px" />
                         <span class="fr_lang info-cv lien_contacts">Mon CV</span>
                         <span class="eng_lang info-cv lien_contacts">My CV</span>
                     </a>
                     <a class="revealBlock" href="https://www.linkedin.com/in/lucas-vaugrente-847211214/" target="_blank"
-                        style="--size: 370px;">
-                        <img src="img/icones/logo/Linkedin.webp" width="75" height="75" alt="Lien Linkedin">
+                        style="--size: 370px">
+                        <img src="img/icones/logo/Linkedin.webp" width="75" height="75" alt="Lien Linkedin" />
                         <span class="info-linkedin lien_contacts">in/lucas-vaugrente</span>
                     </a>
                     <a class="block-git revealBlock" href="https://github.com/LucasVaugrente" target="_blank"
-                        style="--size: 330px;">
-                        <img src="img/icones/logo/GitHub.webp" width="75" height="75" alt="Lien GitHub">
+                        style="--size: 330px">
+                        <img src="img/icones/logo/GitHub.webp" width="75" height="75" alt="Lien GitHub" />
                         <span class="info-git lien_contacts">LucasVaugrente</span>
                     </a>
                 </div>
-
             </div>
-
         </div>
 
         <footer>
@@ -304,7 +340,7 @@
                 <a class="link-license" href="https://github.com/LucasVaugrente/Site-Personnel/blob/main/LICENSE.md"
                     target="_blank">
                     <span>© 2026 Lucas Vaugrente</span>
-                    <img src="img/icones/logo/licence.webp" width="30" height="30" alt="Licence MIT">
+                    <img src="img/icones/logo/licence.webp" width="30" height="30" alt="Licence MIT" />
                     <span class="fr_lang">Licence MIT</span>
                     <span class="eng_lang">MIT License</span>
                 </a>
@@ -312,18 +348,18 @@
                     <span class="fr_lang">Dépôt GitHub</span>
                     <span class="eng_lang">GitHub Repository</span>
                     <img class="logoGithub" src="img/icones/logo/GitHub_blanc.webp" width="25" height="25"
-                        alt="Lien GitHub" title="GitHub du site">
+                        alt="Lien GitHub" title="GitHub du site" />
                 </a>
             </div>
 
-            <span class="fr_lang thanks">Ce site a été créé en HTML, CSS et JavaScript. Merci d'avoir lu jusqu'au
-                bout.</span>
-            <span class="eng_lang thanks">This site was created using HTML, CSS, and JavaScript. Thank you for reading
-                to the end.</span>
+            <span class="fr_lang thanks">Ce site a été créé en HTML, CSS et JavaScript. Merci d'avoir lu
+                jusqu'au bout.</span>
+            <span class="eng_lang thanks">This site was created using HTML, CSS, and JavaScript. Thank you for
+                reading to the end.</span>
         </footer>
-
     </main>
 
+    <script defer src="js/utils.js"></script>
     <script defer src="js/reveal_info.js"></script>
     <script defer src="js/skills.js"></script>
     <script defer src="js/download.js"></script>
@@ -332,7 +368,6 @@
     <script defer src="js/experiences.js"></script>
     <script defer src="librairies/particles.js"></script>
     <script defer src="js/app.js"></script>
-
 </body>
 
 </html>

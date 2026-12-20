@@ -3,143 +3,138 @@
     "software": [
       {
         "name": "C",
-        "image": "/img/icones/languages/C.svg",
+        "image": "/img/icones/languages/c-logo.svg",
         "link": "https://fr.wikipedia.org/wiki/C_(langage)"
       },
       {
         "name": "Python",
-        "image": "/img/icones/languages/Python.svg",
+        "image": "/img/icones/languages/python-logo.svg",
         "link": "https://www.python.org/"
       },
       {
         "name": "Java",
-        "image": "/img/icones/languages/Java.svg",
+        "image": "/img/icones/languages/java-logo.svg",
         "link": "https://fr.wikipedia.org/wiki/Java_(langage)"
       },
       {
         "name": "PHP",
-        "image": "/img/icones/languages/Php.svg",
+        "image": "/img/icones/languages/php-logo.svg",
         "link": "https://fr.wikipedia.org/wiki/PHP#:~:text=PHP%3A%20Hypertext%20Preprocessor%2C%20plus%20connu,langage%20interpr%C3%A9t%C3%A9%20de%20fa%C3%A7on%20locale."
       },
       {
         "name": "Bash",
-        "image": "/img/icones/languages/Bash.svg",
+        "image": "/img/icones/languages/bash-logo.svg",
         "link": "https://fr.wikipedia.org/wiki/Bourne-Again_shell"
       },
       {
         "name": "Docker",
-        "image": "/img/icones/languages/docker.webp",
+        "image": "/img/icones/languages/docker-logo.svg",
         "link": "https://www.docker.com"
       },
       {
         "name": "JavaFX",
-        "image": "/img/icones/languages/JavaFX.svg",
+        "image": "/img/icones/languages/javafx-logo.svg",
         "link": "https://fr.wikipedia.org/wiki/JavaFX"
       },
       {
         "name": "Flutter",
-        "image": "/img/icones/languages/flutter.png",
+        "image": "/img/icones/languages/flutter-logo.svg",
         "link": "https://flutter.dev/"
       },
       {
         "name": "Git",
-        "image": "/img/icones/logo/Git.svg",
+        "image": "/img/icones/languages/git-logo.svg",
         "link": "https://git-scm.com/"
       },
       {
         "name": "Unix",
-        "image": "/img/icones/languages/Unix.svg",
+        "image": "/img/icones/languages/unix-logo.svg",
         "link": "https://fr.wikipedia.org/wiki/Unix"
       },
       {
         "name": "Kotlin",
-        "image": "/img/icones/languages/kotlin.webp",
+        "image": "/img/icones/languages/kotlin-logo.svg",
         "link": "https://kotlinlang.org/docs/home.html"
       }
     ],
     "front": [
       {
         "name": "HTML",
-        "image": "/img/icones/languages/Html.svg",
+        "image": "/img/icones/languages/html-logo.svg",
         "link": "https://fr.wikipedia.org/wiki/Hypertext_Markup_Language"
       },
       {
         "name": "CSS",
-        "image": "/img/icones/languages/Css.svg",
+        "image": "/img/icones/languages/css-logo.svg",
         "link": "https://fr.wikipedia.org/wiki/Feuilles_de_style_en_cascade"
       },
       {
         "name": "JavaScript",
-        "image": "/img/icones/languages/JavaScript.svg",
+        "image": "/img/icones/languages/javascript-logo.svg",
         "link": "https://fr.wikipedia.org/wiki/JavaScript"
       },
       {
         "name": "Vue.JS",
-        "image": "/img/icones/languages/vuejs.webp",
+        "image": "/img/icones/languages/vuejs-logo.svg",
         "link": "https://vuejs.org"
       },
       {
         "name": "React",
-        "image": "/img/icones/languages/react.webp",
+        "image": "/img/icones/languages/react-logo.svg",
         "link": "https://fr.legacy.reactjs.org/"
       },
       {
         "name": "Bootstrap",
-        "image": "/img/icones/languages/Bootstrap.svg",
+        "image": "/img/icones/languages/bootstrap-logo.svg",
         "link": "https://getbootstrap.com/"
       },
       {
         "name": "JQuery",
-        "image": "/img/icones/languages/jquery.webp",
+        "image": "/img/icones/languages/jquery-logo.svg",
         "link": "https://jquery.com"
       },
       {
         "name": "Figma",
-        "image": "/img/icones/languages/Figma.svg",
+        "image": "/img/icones/languages/figma-logo.svg",
         "link": "https://www.figma.com/"
       }
     ],
     "back": [
       {
         "name": "Python",
-        "image": "/img/icones/languages/Python.svg",
+        "image": "/img/icones/languages/python-logo.svg",
         "link": "https://www.python.org/"
       },
       {
         "name": "Sprint Boot",
-        "image": "/img/icones/languages/spring-boot.svg",
+        "image": "/img/icones/languages/spring-boot-logo.svg",
         "link": "https://spring.io/"
       },
       {
         "name": "NodeJS",
-        "image": "/img/icones/languages/nodejs.webp",
+        "image": "/img/icones/languages/nodejs-logo.svg",
         "link": "https://nodejs.org/en"
       },
       {
-        "name": "CodeIgniter",
-        "image": "/img/icones/languages/codeigniter.webp",
-        "link": "https://codeigniter.com"
-      },
-      {
         "name": "PHP",
-        "image": "/img/icones/languages/Php.svg",
+        "image": "/img/icones/languages/php-logo.svg",
         "link": "https://fr.wikipedia.org/wiki/PHP#:~:text=PHP%3A%20Hypertext%20Preprocessor%2C%20plus%20connu,langage%20interpr%C3%A9t%C3%A9%20de%20fa%C3%A7on%20locale."
       }
     ],
     "data": [
       {
         "name": "MySQL",
-        "image": "/img/icones/languages/MySQL.svg",
+        "image": "/img/icones/languages/mysql-logo.svg",
         "link": "https://www.mysql.com/fr/"
       },
       {
         "name": "PostgreSQL",
-        "image": "/img/icones/languages/PostgreSQL.webp",
+        "image": "/img/icones/languages/postgresql-logo.svg",
         "link": "https://www.postgresql.org/"
       },
       {
         "name": "MongoDB",
-        "image": "/img/icones/languages/MongoDB.svg",
+        "image": "/img/icones/languages/mongodb-logo.svg",
         "link": "https://www.mongodb.com/"
       }
     ]

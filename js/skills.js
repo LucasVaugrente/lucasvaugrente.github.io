@@ -8,8 +8,6 @@ const blockSoftwareDev = document.querySelector(".software");
 const blockBackEnd = document.querySelector(".back");
 const blockData = document.querySelector(".data");
 
-link_website = "https://lucasvaugrente.github.io/portfolio/"
-
 fetch(link_website + "data/skills.json")
   .then((response) => response.json())
   .then((data) => {

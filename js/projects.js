@@ -2,8 +2,6 @@ const Section_projects = document.querySelector(".section-projects");
 const dynamicStylesProject = document.getElementById("project-styles");
 const mediaQueryProject = "@media screen and (max-width:950px) {";
 
-link_website = "https://lucasvaugrente.github.io/portfolio/"
-
 const removeChilds = (parent) => {
   while (parent.lastChild) {
     parent.removeChild(parent.lastChild);
