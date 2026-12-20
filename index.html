@@ -130,21 +130,21 @@
                 <div class="studies">
                     <p class="fr_lang situationNow">
                         Actuellement à
-                        <span class="lien_myself"><a href="https://polytech.univ-tours.fr/" target="_blank">Polytech
-                                Tours</a></span>, je suis en 5ème année de cycle ingénieur. Je souhaite faire un
+                        <a href="https://polytech.univ-tours.fr/" class="lien_myself" target="_blank">Polytech
+                            Tours</a>, je suis en 5ème année de cycle ingénieur. Je souhaite faire un
                         stage à l'étranger pour me familiariser plus avec le métier
                         d'ingénieur.
                     </p>
                     <p class="eng_lang situationNow">
                         Currently in a Master's program in Computer Science at
-                        <span class="lien_myself"><a href="https://polytech.univ-tours.fr/" target="_blank">Polytech
-                                Tours</a></span>, I am in my 5th year of computer science studies. I plan to do
+                        <a href="https://polytech.univ-tours.fr/" class="lien_myself" target="_blank">Polytech
+                            Tours</a>, I am in my 5th year of computer science studies. I plan to do
                         an internship abroad to gain more experience in the engineering
                         field.
                     </p>
                     <p class="fr_lang situationNow">
                         Je fais de plus en plus de
-                        <span class="lien_myself"><a href="#projects">projets</a></span>
+                        <a href="#projects" class="lien_myself">projets</a>
                         personnels en dehors de l'activité scolaire afin de m'améliorer
                         sur des langages appris durant ma formation. Je suis assez
                         passionné et curieux pour découvrir de nouveaux languages de
@@ -153,7 +153,7 @@
                     </p>
                     <p class="eng_lang situationNow">
                         I am increasingly working on
-                        <span class="lien_myself"><a href="#projects">personal projects</a></span>
+                        <a href="#projects" class="lien_myself">personal projects</a>
                         outside of school activities to improve my skills in languages
                         learned during my studies. I am quite passionate and curious about
                         discovering new programming languages, which allows me to
@@ -173,8 +173,8 @@
                                 </div>
                                 <div class="descr">
                                     <p>
-                                        <span class="lien_myself"><a href="https://www.lesrimains.org"
-                                                target="_blank">Lycée Les Rimains Saint-Malo</a></span>
+                                        <a href="https://www.lesrimains.org" class="lien_myself" target="_blank">Lycée
+                                            Les Rimains Saint-Malo</a>
                                     </p>
                                 </div>
                                 <a class="logoSchool" href="https://www.lesrimains.org" target="_blank">
@@ -191,14 +191,14 @@
                                 </div>
                                 <div class="fr_lang descr">
                                     <p>
-                                        <span class="lien_myself"><a href="https://iut-lannion.univ-rennes1.fr/"
-                                                target="_blank">IUT de Lannion</a></span>
+                                        <a href="https://iut-lannion.univ-rennes1.fr/" class="lien_myself"
+                                            target="_blank">IUT de Lannion</a>
                                     </p>
                                 </div>
                                 <div class="eng_lang descr">
                                     <p>
-                                        <span class="lien_myself"><a href="https://iut-lannion.univ-rennes1.fr/"
-                                                target="_blank">IUT of Lannion</a></span>
+                                        <a href="https://iut-lannion.univ-rennes1.fr/" class="lien_myself"
+                                            target="_blank">IUT of Lannion</a>
                                     </p>
                                 </div>
                                 <a class="logoSchool" href="https://iut-lannion.univ-rennes1.fr/" target="_blank">
@@ -216,14 +216,14 @@
                                 </div>
                                 <div class="fr_lang descr">
                                     <p>
-                                        <span class="lien_myself"><a href="https://www.univ-nantes.fr/"
-                                                target="_blank">Université de Nantes</a></span>
+                                        <a href="https://www.univ-nantes.fr/" class="lien_myself"
+                                            target="_blank">Université de Nantes</a>
                                     </p>
                                 </div>
                                 <div class="eng_lang descr">
                                     <p>
-                                        <span class="lien_myself"><a href="https://www.univ-nantes.fr/"
-                                                target="_blank">Nantes University</a></span>
+                                        <a href="https://www.univ-nantes.fr/" class="lien_myself" target="_blank">Nantes
+                                            University</a>
                                     </p>
                                 </div>
                                 <a class="logoSchool" href="https://www.univ-nantes.fr/" target="_blank">
@@ -241,8 +241,8 @@
                                 </div>
                                 <div class="descr">
                                     <p>
-                                        <span class="lien_myself"><a href="https://polytech.univ-tours.fr/"
-                                                target="_blank">Polytech Tours</a></span>
+                                        <a href="https://polytech.univ-tours.fr/" class="lien_myself"
+                                            target="_blank">Polytech Tours</a>
                                     </p>
                                 </div>
                                 <a class="logoSchool" href="https://polytech.univ-tours.fr/" target="_blank">
@@ -269,32 +269,28 @@
         <div id="skills">
             <h1 class="fr_lang title-skills">Compétences</h1>
             <h1 class="eng_lang title-skills">Skills</h1>
-            <div class="types_languages">
-                <h3 class="button-category-language-front">Frontend</h3>
-                <h3 class="button-category-language-dev type_selected">
+
+            <div class="types_languages" role="tablist" aria-label="Catégories de compétences">
+                <button type="button" class="button-category-language-front">Frontend</button>
+                <button type="button" class="button-category-language-dev type_selected">
                     Software Development
-                </h3>
-                <h3 class="button-category-language-back">Backend</h3>
-                <h3 class="button-category-language-data">Data</h3>
+                </button>
+                <button type="button" class="button-category-language-back">Backend</button>
+                <button type="button" class="button-category-language-data">Data</button>
             </div>
 
-            <h2 class="title_types">Software Developpment</h2>
-
+            <h2 class="title_types">Software Development</h2>
             <div class="containerSkills software show"></div>
 
             <h2 class="title_types">Frontend</h2>
-
             <div class="containerSkills front hide"></div>
 
             <h2 class="title_types">Backend</h2>
-
             <div class="containerSkills back hide"></div>
 
             <h2 class="title_types">Data</h2>
-
             <div class="containerSkills data hide"></div>
         </div>
-
         <div class="block-transition white skills_end"></div>
 
         <div id="experiences">

@@ -63,13 +63,14 @@
   padding: 20px;
 }
 
-.types_languages > h3 {
+.types_languages > button {
   font-size: 25px;
   font-family: "inter_semibold", sans-serif;
   text-align: center;
   padding: 15px 20px;
   cursor: pointer;
   transition: 0.4s;
+  border: none;
   border-radius: 20px;
   transition: all 0.3s ease;
 }

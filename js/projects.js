@@ -23,7 +23,6 @@ if (/Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(naviga
   isMobile = true;
 }
 
-
 const fetchProjects = (reveal, lang) => {
   fetch("data/projects.json")
     .then((response) => response.json())
@@ -104,6 +103,7 @@ const fetchProjects = (reveal, lang) => {
         let imgGit = document.createElement("img");
         let agit = document.createElement("a");
         agit.classList.add("lien-github_project");
+        agit.setAttribute("aria-label", data.projects[index].title);
 
         let seeCode = document.createElement("span");
         if (lang === "fr") {
@@ -144,8 +144,7 @@ const fetchProjects = (reveal, lang) => {
 
           cssRules += `
                     .project_${numproject}:before {
-                        background-image: url("${backgroundImage
-            }");
+                        background-image: url("${backgroundImage}");
                     }
                 `;
         }
@@ -157,12 +156,15 @@ const fetchProjects = (reveal, lang) => {
         let lien_vid = document.createElement("a");
         lien_vid.setAttribute("href", data.projects[index].link_git);
         lien_vid.setAttribute("target", "_blank");
+
         if (lang === "fr") {
           lien_vid.setAttribute('aria-label', `Voir le projet ${data.projects[index].title} sur GitHub`);
         }
+
         if (lang === "en") {
           lien_vid.setAttribute('aria-label', `See the project ${data.projects[index].title} on GitHub`);
         }
+
         lien_vid.rel = 'noopener';
 
         lien_vid.classList.add(data.projects[index].class);
@@ -173,9 +175,11 @@ const fetchProjects = (reveal, lang) => {
         source.src = link_website + data.projects[index].video;
         source.type = "video/mp4";
         video.appendChild(source);
-        video.setAttribute("autoplay", "");
-        video.setAttribute("loop", "");
-        video.volume = 0;
+        video.autoplay = true;
+        video.loop = true;
+        video.muted = true;
+        video.playsInline = true;
+        video.setAttribute("aria-hidden", "true");
 
         if (!isMobile) {
           lien_vid.appendChild(video);
