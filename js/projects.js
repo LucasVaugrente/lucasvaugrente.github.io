@@ -8,7 +8,7 @@ const removeChilds = (parent) => {
   }
 };
 
-link_website = "https://lucasvaugrente.github.io/portfolio/";
+link_website = "http://127.0.0.1:5500/";
 
 FR_option.addEventListener("click", () => {
   fetchProjects(false, "fr");
