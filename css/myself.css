@@ -29,7 +29,7 @@
 .studies {
   display: flex;
   flex-direction: column;
-  font-size: 22px;
+  font-size: clamp(16px, 1.6vw, 18px);
   gap: 30px;
 }
 
@@ -258,12 +258,15 @@ ul li .logoSchool img:active {
   ul {
     grid-template-columns: 1fr var(--line-w) 1fr;
   }
+
   ul::before {
     grid-column: 2;
   }
+
   ul li:nth-child(odd) {
     grid-column: 1;
   }
+
   ul li:nth-child(even) {
     grid-column: 3;
   }
@@ -281,6 +284,7 @@ ul li .logoSchool img:active {
     transform: translate(-50%, -50%);
     left: calc(100% + var(--col-gap) + var(--line-w) / 2);
   }
+
   ul li:nth-child(odd) .date {
     border-radius: 0 calc(var(--dateH) / 2) calc(var(--dateH) / 2) 0;
   }
@@ -298,8 +302,8 @@ ul li .logoSchool img:active {
     height: 300px;
   }
 
-  .studies {
-    font-size: 17px;
+  ul li .date {
+    font-size: clamp(1rem, 1.5vw, 1.25rem);
   }
 }
 

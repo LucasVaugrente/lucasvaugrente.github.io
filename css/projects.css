@@ -47,7 +47,7 @@
 }
 
 .p-pitch {
-  font-size: 18px;
+  font-size: clamp(16px, 1.6vw, 14px);
   padding: 20px;
   background-color: var(--project-pitch-backgroundColor);
   color: var(--project-pitch-color);

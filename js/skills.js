@@ -13,7 +13,6 @@ link_website = "https://lucasvaugrente.github.io/portfolio/";
 fetch(link_website + "data/skills.json")
   .then((response) => response.json())
   .then((data) => {
-    console.log(data);
     for (const type in data.skills) {
       for (let index = 0; index < data.skills[type].length; index++) {
         const div = document.createElement("div");
@@ -52,7 +51,6 @@ fetch(link_website + "data/skills.json")
         }
       }
     }
-    console.log(blockData);
   })
   .catch((error) => console.error(error));
 

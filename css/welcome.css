@@ -29,26 +29,26 @@
 }
 
 .welcome {
-  font-size: 20px;
+  font-size: clamp(14px, 1.5vw, 20px);
   color: var(--link-color-backBlue);
   pointer-events: all;
 }
 
 .name {
-  font-size: clamp(40px, 8vw, 80px);
+  font-size: clamp(32px, 6vw, 68px);
   color: var(--white-color);
   font-weight: 700;
   pointer-events: all;
 }
 
 .status {
-  font-size: clamp(40px, 8vw, 70px);
+  font-size: clamp(28px, 5vw, 56px);
   color: var(--welcome-color2);
   pointer-events: all;
 }
 
 .pitch {
-  font-size: 20px;
+  font-size: clamp(14px, 1.5vw, 19px);
   color: var(--welcome-color3);
   white-space: normal;
   width: 70%;
@@ -64,7 +64,8 @@
   padding: 15px 40px;
   color: var(--link-color-backBlue);
   background-color: rgba(0, 0, 0, 0);
-  font-size: 25px;
+  font-size: clamp(16px, 1.8vw, 22px);
+  padding: clamp(10px, 1.2vw, 15px) clamp(24px, 3vw, 40px);
   border: 2px solid var(--link-color-backBlue);
   border-radius: 50px;
   cursor: pointer;
@@ -139,7 +140,6 @@
 
 @media screen and (max-width: 700px) {
   .pitch {
-    font-size: 15px;
     width: 100%;
   }
 }
@@ -148,21 +148,5 @@
   .content {
     height: 80%;
     padding-top: 110px;
-  }
-
-  .welcome {
-    font-size: 14px;
-  }
-
-  .btn-welcome {
-    font-size: 17px;
-  }
-
-  .name {
-    font-size: clamp(30px, 8vw, 80px);
-  }
-
-  .status {
-    font-size: clamp(30px, 8vw, 80px);
   }
 }

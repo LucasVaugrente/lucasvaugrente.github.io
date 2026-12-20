@@ -28,7 +28,7 @@
       },
       {
         "name": "Docker",
-        "image": "/img/icones/languages/docker.png",
+        "image": "/img/icones/languages/docker.webp",
         "link": "https://www.docker.com"
       },
       {
@@ -50,6 +50,11 @@
         "name": "Unix",
         "image": "/img/icones/languages/Unix.svg",
         "link": "https://fr.wikipedia.org/wiki/Unix"
+      },
+      {
+        "name": "Kotlin",
+        "image": "/img/icones/languages/kotlin.svg",
+        "link": "https://kotlinlang.org/docs/home.html"
       }
     ],
     "front": [
@@ -70,12 +75,12 @@
       },
       {
         "name": "Vue.JS",
-        "image": "/img/icones/languages/vuejs.png",
+        "image": "/img/icones/languages/vuejs.webp",
         "link": "https://vuejs.org"
       },
       {
-        "name": "React  ",
-        "image": "/img/icones/languages/react.png",
+        "name": "React",
+        "image": "/img/icones/languages/react.webp",
         "link": "https://fr.legacy.reactjs.org/"
       },
       {
@@ -85,7 +90,7 @@
       },
       {
         "name": "JQuery",
-        "image": "/img/icones/languages/jquery.png",
+        "image": "/img/icones/languages/jquery.webp",
         "link": "https://jquery.com"
       },
       {
@@ -112,18 +117,13 @@
       },
       {
         "name": "CodeIgniter",
-        "image": "/img/icones/languages/codeigniter.png",
+        "image": "/img/icones/languages/codeigniter.webp",
         "link": "https://codeigniter.com"
       },
       {
         "name": "PHP",
         "image": "/img/icones/languages/Php.svg",
         "link": "https://fr.wikipedia.org/wiki/PHP#:~:text=PHP%3A%20Hypertext%20Preprocessor%2C%20plus%20connu,langage%20interpr%C3%A9t%C3%A9%20de%20fa%C3%A7on%20locale."
-      },
-      {
-        "name": "Git",
-        "image": "/img/icones/logo/Git.svg",
-        "link": "https://git-scm.com/"
       }
     ],
     "data": [
@@ -134,7 +134,7 @@
       },
       {
         "name": "PostgreSQL",
-        "image": "/img/icones/languages/PostgreSQL.png",
+        "image": "/img/icones/languages/PostgreSQL.webp",
         "link": "https://www.postgresql.org/"
       },
       {

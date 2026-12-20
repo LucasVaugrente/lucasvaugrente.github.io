@@ -14,7 +14,7 @@ nav {
 
 nav a {
   color: var(--white-color);
-  font-size: 22px;
+  font-size: clamp(16px, 1.6vw, 18px);
   font-family: "inter_semibold", sans-serif;
   pointer-events: all;
 }
@@ -258,7 +258,7 @@ nav a:active {
   }
 
   .nav-links a {
-    font-size: 25px;
+    font-size: clamp(20px, 4vw, 25px);
   }
 
   .link-contact {
