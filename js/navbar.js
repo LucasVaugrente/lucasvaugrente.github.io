@@ -36,7 +36,7 @@ document.querySelectorAll(".eng_lang").forEach((element) => {
 });
 
 FR_option.addEventListener("click", () => {
-  languageSelected.src = "img/icones/logo/fr_icon.webp";
+  languageSelected.src = flag_france;
   document.querySelectorAll(".eng_lang").forEach((element) => {
     element.style.display = "none";
   });
@@ -47,7 +47,7 @@ FR_option.addEventListener("click", () => {
 });
 
 EN_option.addEventListener("click", () => {
-  languageSelected.src = "img/icones/logo/en_icon.webp";
+  languageSelected.src = uk_france;
   document.querySelectorAll(".eng_lang").forEach((element) => {
     element.style.display = "block";
   });

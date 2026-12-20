@@ -119,7 +119,7 @@ const fetchProjects = (reveal, lang) => {
         agit.appendChild(seeCode);
 
         imgGit.classList.add("logo-github");
-        imgGit.setAttribute("src", link_website + "img/icones/logo/GitHub_blanc.webp");
+        imgGit.setAttribute("src", link_website + "img/icones/logo/github-logo-white.svg");
         if (lang === "fr") {
           imgGit.setAttribute("alt", "Logo Github");
           imgGit.setAttribute("title", "Lien Github");

@@ -1,0 +1,10 @@
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Uploaded to: SVG Repo, www.svgrepo.com, Transformed by: SVG Repo Mixer Tools -->
+<svg xmlns="http://www.w3.org/2000/svg" class="icon" style="vertical-align: middle; fill: currentcolor; overflow: hidden; width: 200px; height: 200px; color: rgb(0, 0, 0);" version="1.1" viewBox="0 0 1024 1024" width="200px" height="200px" fill="#000000">
+<g id="SVGRepo_bgCarrier" stroke-width="0"/>
+<g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="SVGRepo_iconCarrier">
+<path d="M516.224 810.688v-46.912H166.4V832c0 14.08 11.456 25.6 25.6 25.6h333.568a123.712 123.712 0 0 1-9.344-46.912zM174.912 192a102.4 102.4 0 0 1 102.4-102.4h533.376l0.512 0.064a123.712 123.712 0 0 1 87.04 36.16 123.776 123.776 0 0 1-87.552 211.2h-46.912v473.664A123.84 123.84 0 0 1 640 934.4H192A102.4 102.4 0 0 1 89.6 832v-106.688a38.4 38.4 0 0 1 38.4-38.4h46.912V192z m588.8 68.224h46.976a46.912 46.912 0 1 0-46.912-46.912v46.912z m-512 426.688h302.976a38.4 38.4 0 0 1 38.4 38.4v85.376a46.976 46.976 0 0 0 93.824 0V213.312c0-16.192 3.2-32.128 9.344-46.912H277.312a25.6 25.6 0 0 0-25.6 25.6v494.912z" fill="#ffffff"/>
+<path d="M554.688 260.224a38.4 38.4 0 1 1 0 76.8H384a38.4 38.4 0 1 1 0-76.8h170.688zM554.688 430.976a38.4 38.4 0 1 1 0 76.8H384a38.4 38.4 0 1 1 0-76.8h170.688z" fill="#ffffff"/>
+</g>
+</svg>
